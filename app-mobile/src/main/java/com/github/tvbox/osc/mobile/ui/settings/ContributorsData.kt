@@ -72,6 +72,12 @@ internal object ContributorsRepository {
             medal = MedalKind.LaurelStar,
             prs = listOf(
                 ContributorPr(
+                    number = 16,
+                    title = "跨区域站内小窗播放（含 TMDB 内联）",
+                    mergedDate = "2026-12-26",
+                    summary = "将点播与 TMDB 内联会话提升到根层，支持可拖动、等比缩放与 16:9/9:16 切换的站内小窗。",
+                ),
+                ContributorPr(
                     number = 11,
                     title = "AI 字幕翻译与语音字幕",
                     mergedDate = "2026-12-25",
